@@ -1,4 +1,4 @@
- import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, MapPin, Code2, Terminal, Braces, Database, ExternalLink } from 'lucide-react'
+ import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, MapPin, Code2, Terminal, Braces, Database, ExternalLink,Download } from 'lucide-react'
 import { motion } from 'framer-motion'
 import Navbar from './components/Navbar'
 import SectionHeading from './components/SectionHeading'
@@ -20,10 +20,25 @@ function App() {
               <p className="hero-kicker"><strong>HELLO, I'M ABUL HASAN</strong></p>
               <h1>Building useful<br/><span>digital things.</span></h1>
               <p className="hero-description">{profile.intro}</p>
-              <div className="hero-actions">
-                <a className="button-dark" href="#projects">EXPLORE MY WORK <ArrowUpRight size={16}/></a>
-                <a className="text-link" href="#contact">GET IN TOUCH <ArrowDown size={14}/></a>
-              </div>
+              
+<div className="hero-actions">
+  <a className="button-dark" href="#projects">
+    EXPLORE MY WORK <ArrowUpRight size={16} />
+  </a>
+
+  <a
+    className="button-dark"
+    href="/resume.pdf"
+    download="Abul_Hasan_Resume.pdf"
+  >
+    DOWNLOAD RESUME <Download size={16} />
+  </a>
+
+  <a className="text-link" href="#contact">
+    GET IN TOUCH <ArrowDown size={14} />
+  </a>
+</div>
+
             </div>
             <div className="hero-aside">
               <div className="portrait-card">
